@@ -1,0 +1,37 @@
+{
+  "name": "@medjoaquin/dsh-readbiopaper-preset",
+  "version": "1.0.0",
+  "description": "Journal Club literature-reading agent preset for clinical, biomedical and life-science graduate students.",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "docs",
+    "docs/*.md",
+    "docs/*.svg",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "author": "medjoaquin",
+  "homepage": "https://github.com/medjoaquin617/dsh-readbiopaper-preset#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/medjoaquin617/dsh-readbiopaper-preset.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-preset",
+    "deepseek-harness",
+    "ai",
+    "biomedicine",
+    "literature"
+  ]
+}

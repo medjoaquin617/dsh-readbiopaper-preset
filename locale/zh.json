@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "文献阅读",
+    "description": "新增「文献阅读」Agent 预设：用口语化中文逐图、逐 panel 讲解英文生物医学文献，面向临床医学、基础医学与生物医学研究生。新建会话后在预设选择器中选择「文献阅读」即可。预设通过 dsh-doc-reader 的 pdf_read 抽取 PDF 文本、doc_ocr 识别扫描页与图片文字；只有支持图片输入的模型才能渲染读图。没有 shell、Python 和联网搜索。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

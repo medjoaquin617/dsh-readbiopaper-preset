@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Literature reading",
+    "description": "Adds the 文献阅读 (Journal Club literature reading) agent preset: it explains English biomedical papers in plain Chinese, figure by figure, for clinical, basic-medicine and biomedical graduate students. Start a new session and choose 文献阅读 in the preset picker. It reads PDF text with pdf_read and OCRs scanned pages and images with doc_ocr from dsh-doc-reader; rendering pages as images needs an image-capable model. No shell, Python or web search.",
+    "detail": "docs/DETAIL.md"
+  }
+}
